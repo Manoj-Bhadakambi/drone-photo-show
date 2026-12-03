@@ -6,7 +6,9 @@ const ctx = cv.getContext("2d");
 const overlay = document.getElementById("overlay");
 const statusEl = document.getElementById("status");
 const startBtn = document.getElementById("startBtn");
+const nameInput = document.getElementById("nameInput");
 const capEl = document.getElementById("caption");
+nameInput.value = C.name || "";
 document.getElementById("cap1").textContent = C.caption1;
 document.getElementById("cap2").textContent = C.caption2;
 
@@ -37,6 +39,7 @@ for (let i = 0; i < 16; i++) {
 }
 PHOTO_COLORS.push("rgb(255,230,150)"); // bucket 16 = name text
 let photoReady = false, photoBuckets = null, swarmBuckets, sphereBuckets;
+let photoImage = null, builtName = C.name || "";
 
 function initParticles() {
   const R = 235, ga = Math.PI * (3 - Math.sqrt(5));
@@ -122,6 +125,7 @@ function buildPhoto(img) {
   }
   photoBuckets = group(bucketPhoto, 17);
   photoReady = true;
+  builtName = C.name || "";
 }
 
 function samplePhoto(img, cols, aspect, PH, MAXW) {
@@ -232,6 +236,16 @@ function phaseAt(t) {
   return "swarm";
 }
 function start() {
+  C.name = nameInput.value.trim();
+  if (photoImage && C.name !== builtName) {
+    try {
+      buildPhoto(photoImage);
+    } catch (e) {
+      statusEl.className = "err";
+      statusEl.textContent = "Couldn't update the name. Please try a shorter name.";
+      return;
+    }
+  }
   overlay.classList.add("hide");
   sparks.length = 0;
   for (let i = 0; i < N; i++) { px[i] = (Math.random() - .5) * 60; py[i] = (Math.random() - .5) * 60; pz[i] = (Math.random() - .5) * 60; sizeNow[i] = SIZE_SPHERE; }
@@ -319,6 +333,7 @@ function loadImage(src) {
   const img = new Image();
   img.onload = () => {
     try {
+      photoImage = img;
       buildPhoto(img);
       statusEl.textContent = "Photo ready ✔  — press Start";
       startBtn.disabled = false;
@@ -338,6 +353,10 @@ document.getElementById("photoInput").addEventListener("change", e => {
 });
 document.getElementById("audioInput").addEventListener("change", e => {
   const f = e.target.files[0]; if (f) { setAudio(URL.createObjectURL(f)); statusEl.className = ""; statusEl.textContent = "Music loaded: " + f.name; }
+});
+nameInput.addEventListener("input", () => {
+  C.name = nameInput.value.trim();
+  if (photoReady) statusEl.textContent = "Your name will appear when you start the show.";
 });
 startBtn.addEventListener("click", start);
 window.addEventListener("keydown", e => {

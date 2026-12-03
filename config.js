@@ -7,7 +7,7 @@ window.CONFIG = {
   audio: "assets/i/audio.mpeg",     // default audio
 
   // ---- Text ----
-  name: "CHETAN",             // dotted text shown under the photo
+  name: "nayaniii",             // dotted text shown under the photo
   caption1: "And somehow",       // top white text
   caption2: "it turned interesting..",  // green text under it
   showCaption: true,

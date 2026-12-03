@@ -13,7 +13,8 @@ WHERE TO ADD YOUR PHOTO AND AUDIO
   assets/music.mp3  <- replace with your song  (same name, or change it in config.js)
   OR use the "Choose photo" / "Choose music" buttons on the start screen.
 
-CHANGE NAME / TEXT / LOOK: edit config.js (name, caption1, caption2, timeline...)
+CHANGE NAME: enter it on the start screen before pressing Start.
+CHANGE CAPTIONS / LOOK: edit config.js (caption1, caption2, timeline...)
 
 TIPS
   - Best photo: portrait, face on a plain dark or plain light background.
