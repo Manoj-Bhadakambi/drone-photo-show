@@ -15,6 +15,7 @@ WHERE TO ADD YOUR PHOTO AND AUDIO
 
 CHANGE NAME: enter it on the start screen before pressing Start.
 CHANGE CAPTIONS / LOOK: edit config.js (caption1, caption2, timeline...)
+The Kalki Instagram link at the bottom of the show opens the Instagram profile.
 
 TIPS
   - Best photo: portrait, face on a plain dark or plain light background.
