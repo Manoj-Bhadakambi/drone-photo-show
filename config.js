@@ -10,7 +10,7 @@ window.CONFIG = {
   name: "nayaniii",             // dotted text shown under the photo
   caption1: "And somehow",       // top white text
   caption2: "it turned interesting..",  // green text under it
-  showCaption: true,
+  showCaption: false,
 
   // ---- Look ----
   particleCount: 7000,           // lower (4000) if your PC is slow

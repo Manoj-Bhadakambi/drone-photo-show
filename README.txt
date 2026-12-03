@@ -14,6 +14,7 @@ WHERE TO ADD YOUR PHOTO AND AUDIO
   OR use the "Choose photo" / "Choose music" buttons on the start screen.
 
 CHANGE NAME: enter it on the start screen before pressing Start.
+CAPTIONS are off by default; set showCaption to true in config.js to enable them.
 CHANGE CAPTIONS / LOOK: edit config.js (caption1, caption2, timeline...)
 
 TIPS
