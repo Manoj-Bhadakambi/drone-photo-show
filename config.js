@@ -3,11 +3,11 @@
 // ============================================================
 window.CONFIG = {
   // ---- Your files (put them inside the "assets" folder) ----
-  photo: "assets/i/photo.jpg.jpeg", // default picture
+  photo: "",                       // choose a photo on the start screen
   audio: "assets/i/audio.mpeg",     // default audio
 
   // ---- Text ----
-  name: "nayaniii",             // dotted text shown under the photo
+  name: "Name",             // dotted text shown under the photo
   caption1: "And somehow",       // top white text
   caption2: "it turned interesting..",  // green text under it
   showCaption: false,

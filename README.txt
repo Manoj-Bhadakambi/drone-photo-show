@@ -9,9 +9,9 @@ Browser opens automatically -> click "Start show".
 (Don't just double-click index.html: browsers block reading photo pixels from local files.)
 
 WHERE TO ADD YOUR PHOTO AND AUDIO
-  assets/photo.jpg  <- replace with your photo (same name, or change it in config.js)
-  assets/music.mp3  <- replace with your song  (same name, or change it in config.js)
-  OR use the "Choose photo" / "Choose music" buttons on the start screen.
+  No photo is selected by default. Choose one on the start screen, or set photo in config.js.
+  Default music: assets/i/audio.mpeg (change audio in config.js to use a different file).
+  OR use the "Choose music" button on the start screen.
 
 CHANGE NAME: enter it on the start screen before pressing Start.
 CAPTIONS are off by default; set showCaption to true in config.js to enable them.

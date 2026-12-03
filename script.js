@@ -364,5 +364,7 @@ window.addEventListener("keydown", e => {
   if (e.key === "f" || e.key === "F") { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
 });
 
-resize(); initParticles(); setAudio(C.audio); loadImage(C.photo);
+resize(); initParticles(); setAudio(C.audio);
+if (C.photo) loadImage(C.photo);
+else statusEl.textContent = "Choose a photo to start.";
 })();
