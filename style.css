@@ -5,14 +5,6 @@ canvas{position:fixed;inset:0;display:block}
 #caption.on{opacity:1}
 #cap1{font-weight:900;font-size:clamp(26px,5.5vmin,56px);letter-spacing:.5px}
 #cap2{font-weight:700;font-size:clamp(12px,2.2vmin,22px);color:#b6ff2a;margin-top:2px}
-.instagram-link{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom));transform:translateX(-50%);
-  z-index:11;display:flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid rgba(255,255,255,.35);
-  border-radius:24px;background:rgba(10,10,10,.72);color:#fff;text-decoration:none;font-weight:700;font-size:15px;
-  transition:background .2s,border-color .2s}
-.instagram-link:hover,.instagram-link:focus-visible{background:rgba(182,255,42,.16);border-color:#b6ff2a}
-.instagram-link:focus-visible{outline:2px solid #b6ff2a;outline-offset:3px}
-.instagram-link svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
-.instagram-link .instagram-dot{fill:currentColor;stroke:none}
 #overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;flex-direction:column;
   align-items:center;justify-content:center;gap:18px;z-index:10;text-align:center;padding:20px}
 #overlay.hide{display:none}
