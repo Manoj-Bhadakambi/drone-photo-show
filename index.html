@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drone Photo Show</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+
+<div id="caption">
+  <div id="cap1"></div>
+  <div id="cap2"></div>
+</div>
+
+<div id="overlay">
+  <h1>Drone Photo Show</h1>
+  <p id="status">Loading photo…</p>
+  <button id="startBtn" disabled>▶ Start show</button>
+  <div class="pickers">
+    <label>🖼 Choose photo <input type="file" id="photoInput" accept="image/*"></label>
+    <label>🎵 Choose music <input type="file" id="audioInput" accept="audio/*"></label>
+  </div>
+  <p class="hint">Tip: press <b>R</b> to replay, <b>F</b> for fullscreen</p>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
